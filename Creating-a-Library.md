@@ -13,4 +13,4 @@ We offer a tool to automatically generate the required files when hosting a libr
 
 
 ### Next Steps:
-Host your library - [`visit`]()
+Host your library - [`visit`](- [`visit`](https://github.com/Cattn/GBAv3/wiki/Hosting-a-Library))
