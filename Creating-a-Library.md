@@ -3,7 +3,7 @@ We offer a tool to automatically generate the required files when hosting a libr
 
 ### Prerequisites:
 
-* Download the latest release of the Library Creation Tool from the releases tab [here](https://github.com/Cattn/GBA2.0/releases/latest)
+* Download the latest release of the Library Creation Tool from the releases tab [here](https://github.com/Cattn/gba/releases/latest)
 * Have a Retro Game library, organized into folders by console
 > You can name the folders whatever you like.
 
